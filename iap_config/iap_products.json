@@ -1,0 +1,63 @@
+{
+  "app": "WordWeave",
+  "package": "com.WordWeaveMNG.WordWeave",
+  "remoteConfig": "https://api2.blwsmartware.net/N339.json",
+  "products": [
+    {
+      "productId": "ww_pack_1",
+      "type": "consumable",
+      "coins": 50
+    },
+    {
+      "productId": "ww_pack_2",
+      "type": "consumable",
+      "coins": 100
+    },
+    {
+      "productId": "ww_pack_3",
+      "type": "consumable",
+      "coins": 200
+    },
+    {
+      "productId": "ww_pack_4",
+      "type": "consumable",
+      "coins": 350
+    },
+    {
+      "productId": "ww_pack_5",
+      "type": "consumable",
+      "coins": 500
+    },
+    {
+      "productId": "ww_pack_6",
+      "type": "consumable",
+      "coins": 750
+    },
+    {
+      "productId": "ww_pack_7",
+      "type": "consumable",
+      "coins": 1000
+    },
+    {
+      "productId": "ww_pack_8",
+      "type": "consumable",
+      "coins": 1500
+    },
+    {
+      "productId": "ww_pack_9",
+      "type": "consumable",
+      "coins": 2200
+    },
+    {
+      "productId": "ww_pack_10",
+      "type": "consumable",
+      "coins": 3000
+    },
+    {
+      "productId": "ww_amber",
+      "type": "non-consumable",
+      "title": "Amber",
+      "enabled": true
+    }
+  ]
+}
